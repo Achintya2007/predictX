@@ -1,0 +1,21 @@
+name:CI/CD
+on:
+  push:
+   branches:
+    -main
+    
+Jobs:
+ test:
+  runs-on: ubuntu latest
+   steps: 
+    -name: Checkout code
+    uses: actions/checkout@v4
+
+    -name: Setup node
+    uses: actions/setup-node@v4
+    
+    -name: Install dependencies
+    uses: npm ci
+
+    -name:run dev
+    uses: npm run dev
