@@ -18,6 +18,10 @@ jobs:
 
       - name: install dependancies
         run: npm i
+       
+      - name: install dependancies
+        run: npm i --legancy-peer-deps 
+          
 
       - name: run dev
         run : npm run dev
